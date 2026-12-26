@@ -34,6 +34,10 @@ Hunyuan badges now use these specific brand images instead of the generic Tencen
 
 ## Hunyuan release references
 
+- Hy4.1 flash: December 2026; https://huggingface.co/tencent/Hy4.1-flash
+  Tencent's model card describes improvements in knowledge work, frontend
+  development, and computer use at the same price as Hy4 flash. The model
+  listing dates the update to December 24: https://hy.tencent.com/model/hy-model
 - Hy4 flash: November 16, 2026; https://hy.tencent.ai/research/hy4-flash
   Date and cost-efficiency claim verified against Tencent's announcement:
   https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows/
